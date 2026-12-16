@@ -1,0 +1,106 @@
+{
+ "bricks": {
+  "mean": [
+   0.4124,
+   0.4124,
+   0.4124
+  ],
+  "scan": "Bricks051"
+ },
+ "asphalt": {
+  "mean": [
+   0.384,
+   0.3839,
+   0.3838
+  ],
+  "scan": "Asphalt031"
+ },
+ "asphaltOld": {
+  "mean": [
+   0.2395,
+   0.2422,
+   0.2477
+  ],
+  "scan": "Asphalt015"
+ },
+ "plaster": {
+  "mean": [
+   0.7793,
+   0.7793,
+   0.7793
+  ],
+  "scan": "Plaster001"
+ },
+ "grass": {
+  "mean": [
+   0.3393,
+   0.4305,
+   0.0918
+  ],
+  "scan": "Grass004"
+ },
+ "ground": {
+  "mean": [
+   0.6801,
+   0.5284,
+   0.319
+  ],
+  "scan": "Ground054"
+ },
+ "scrub": {
+  "mean": [
+   0.37,
+   0.3432,
+   0.1245
+  ],
+  "scan": "Ground037"
+ },
+ "gravel": {
+  "mean": [
+   0.3816,
+   0.3682,
+   0.261
+  ],
+  "scan": "Gravel041"
+ },
+ "rooftiles": {
+  "mean": [
+   0.4975,
+   0.4975,
+   0.4975
+  ],
+  "scan": "RoofingTiles014A"
+ },
+ "concrete": {
+  "mean": [
+   0.7679,
+   0.7679,
+   0.7679
+  ],
+  "scan": "Concrete034"
+ },
+ "concreteRough": {
+  "mean": [
+   0.5109,
+   0.5109,
+   0.5109
+  ],
+  "scan": "Concrete040"
+ },
+ "barkDeep": {
+  "mean": [
+   0.3191,
+   0.3083,
+   0.2828
+  ],
+  "scan": "Bark001"
+ },
+ "barkPale": {
+  "mean": [
+   0.4419,
+   0.4248,
+   0.2971
+  ],
+  "scan": "Bark007"
+ }
+}
